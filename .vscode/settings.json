@@ -1,0 +1,11 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[swift]": {
+    "editor.defaultFormatter": "sswg.swift-lang"
+  },
+  "files.eol": "\n",
+  "swift.swiftEnvironmentVariables": {
+    "APP_ENV": "development"
+  }
+}

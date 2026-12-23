@@ -1,0 +1,28 @@
+{
+  "name": "appkit-template",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Production-ready macOS Desktop template using Swift 6 Strict Concurrency and Programmatic AppKit",
+  "scripts": {
+    "dev": "swift run",
+    "build": "swift build -c release",
+    "package": "bash scripts/package.sh",
+    "type-check": "swift build",
+    "lint": "swiftlint lint --strict && prettier --check .",
+    "format": "prettier --write .",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.{json,yml,yaml,md,mjs}": [
+      "prettier --write"
+    ]
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^19.8.0",
+    "@commitlint/config-conventional": "^19.8.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^15.5.0",
+    "prettier": "^3.5.3"
+  }
+}
